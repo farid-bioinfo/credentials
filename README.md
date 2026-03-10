@@ -2,11 +2,11 @@
 
 ## 🎓 Master's Degree in Bioinformatics and Biostatistics
 **Universidad Católica San Antonio (UCAM) / CEMP**  
-📅 Completed: October 2025  
+📅 Completed: October 2024  
 📊 Grade: **9.43/10** (Excellent)  
 📖 Credits: 60 ECTS  
 🆔 Registration: P59871  
-📄 [View Certificate (PDF)](./MSc_Bioinformatics_Cert_Diploma_formacion_continua.pdf)
+📄 Certificate available upon request
 
 ### Core Modules
 | Module | ECTS | Focus Areas |
